@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:wght@400;600&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    /* font-weight: 600;
+    font-style: normal; */
+}
+
+body {
+    background-color: black;
+    height: 100%;
+    color: white;
+}
+
+.main {
+    background-image: url(assets/Images/hero-img.jpg);
+    height: 100vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    position: relative;
+}
+
+.main .box {
+    height: 100vh;
+    width: 100%;
+    opacity: 0.74;
+    position: absolute;
+    top: 0;
+    background-color: black;
+    /* background-image: linear-gradient(360deg, rgba(0, 0, 0, 0.8500) 8.000%, rgba(0, 0, 0, 0.8465) 15.67%, rgba(0, 0, 0, 0.8361) 23.33%, rgba(0, 0, 0, 0.8187) 31.00%, rgba #000000cb (0, 0, 0, 0.7944) 38.67%, rgba(0, 0, 0, 0.7632) 46.33%, rgba(0, 0, 0, 0.7250) 54.00%, rgba(0, 0, 0, 0.6868) 61.67%, rgba(0, 0, 0, 0.6556) 69.33%, rgba(0, 0, 0, 0.6312) 77.00%, rgba(0, 0, 0, 0.6139) 84.67%, rgba(0, 0, 0, 0.6035) 92.33%, rgba(0, 0, 0, 0.6000) 100.0%); */
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+}
+
+nav img {
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+
+    position: relative;
+    font-family: "Martel Sans", sans-serif;
+    gap: 23px;
+    text-align: center;
+    padding: 0 250px;
+
+
+
+}
+
+.hero>:nth-child(1) {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 24px;
+
+}
+
+.hero> :nth-child(3) {
+    font-weight: 200;
+    font-size: 18px;
+
+}
+
+.line {
+    height: 11px;
+    background: linear-gradient(to right, rgba(33, 13, 22, 1) 16%, rgba(184, 40, 105, 1), rgba(229, 9, 20, 1), rgba(184, 40, 105, 1), rgba(33, 13, 22, 1) 84%);
+}
+
+.btn {
+    padding: 8px 18px;
+    font-weight: 500;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.btn-red {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 18px;
+    border-radius: 8px;
+    margin: 12px 23px;
+
+}
+
+.hero button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+}
+
+.main input {
+    padding: 8px 101px 8px 24px;
+    font-size: 20px;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 12px;
+    font-weight: 900;
+
+    /* padding: 1.25rem 1rem 0.25rem 1rem; */
+    background: rgba(22, 22, 22, 0.7);
+    border-color: rgba(128, 128, 128, 0.7);
+
+}
+
+/* first Section */
+
+
+
+.firstsection h2 {
+    margin: 25px 0 10px 7.5rem;
+
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    overflow-x: scroll;
+}
+
+.image-slider {
+    display: flex;
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    grid-gap: 10px;
+    padding: 20px;
+    flex: none;
+}
+
+.image-slider img {
+    /* width: 100%; */
+    transition: transform 0.5s;
+}
+
+.container::-webkit-scrollbar {
+    display: none;
+}
+
+.main-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px auto;
+}
+
+
+#backbtn,
+#nextbtn {
+    width: 50px;
+    cursor: pointer;
+    margin: 40px;
+}
+
+.image-slider img:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    margin: 10px auto;
+    width: 70% auto;
+    height: 350px;
+    gap: 20px;
+
+
+
+}
+
+.card-data {
+    font-size: 18px;
+    background-color: red;
+    padding: 18px 25px;
+    width: 250px;
+    height: 200px;
+  
+    border-radius: 10px;
+   background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+
+
+}
+
+.card-div p{
+    font-size: 15px;
+    line-height: 1.2rem;
+    margin: 15px;
+}
+
+
+
+/* Question Section Start  */
+.question-section{
+   margin: 20px  7.5rem;
+}
+
+.question-section h2{
+    margin: 12px;
+  
+}
+.question-box{
+    display: flex;
+    justify-content: space-between;
+    margin: 28px auto;
+    max-width: 80vw;
+   background-color: #2d2d2d;
+    color: rgb(255, 255, 255);
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 1s ease-out;
+}
+
+.question-box span{
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.question-box:hover{
+    
+    background-color: rgb(78, 75, 75); 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
