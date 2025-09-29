@@ -7,7 +7,7 @@ let nextbtn = document.getElementById("nextbtn");
 
 scrollcontainer.addEventListener("wheel", (evt) => {
     evt.preventDefault();
-    scrollcontainer.scrollLeft += evt.deltaY;
+    scrollcontainer.scrollLeft -= evt.deltaY;
     scrollcontainer.style.scrollBehavior = "auto";
 
 
